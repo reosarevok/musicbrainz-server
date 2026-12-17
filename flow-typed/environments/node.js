@@ -124,6 +124,7 @@ declare class Buffer extends Uint8Array {
   static from(value: string, encoding?: buffer$Encoding): Buffer;
   static from(value: ArrayBuffer | SharedArrayBuffer, byteOffset?: number, length?: number): Buffer;
   static from<This = void>(iterable: ArrayLike<number> | Iterable<number>, mapFn?: (this : This, element: number) => number, thisArg?: This): this;
+  static from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: unknown): this;
   static isBuffer(obj: any): boolean;
   static isEncoding(encoding: string): boolean;
 }

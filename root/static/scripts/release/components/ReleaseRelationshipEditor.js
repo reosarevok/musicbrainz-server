@@ -770,10 +770,7 @@ function* getAllRelationshipEdits(
 function stateHasPendingEdits(
   state: ReleaseRelationshipEditorStateT,
 ): boolean {
-  if (!getAllRelationshipEdits(state).next().done) {
-    return true;
-  }
-  return false;
+  return getAllRelationshipEdits(state).next().done !== true;
 }
 
 async function submitRelationshipEdits(

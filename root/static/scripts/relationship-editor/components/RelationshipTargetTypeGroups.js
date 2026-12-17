@@ -50,7 +50,7 @@ component _RelationshipTargetTypeGroups(
     }
     const isLinkTypeGroupEmpty = iterateRelationshipsInTargetTypeGroup(
       targetTypeGroup,
-    ).next().done;
+    ).next().done === true;
     if (!isLinkTypeGroupEmpty) {
       sections.push(
         <RelationshipTargetTypeGroup

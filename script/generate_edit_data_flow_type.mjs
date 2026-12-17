@@ -58,7 +58,7 @@ yargs
       /*:: @@asyncIterator: function () { return it; }, */
       next() {
         if (buffer == null) {
-          return Promise.resolve({done: true});
+          return Promise.resolve({done: true, value: undefined});
         }
         if (index < buffer.length) {
           return Promise.resolve({
@@ -82,7 +82,7 @@ yargs
               });
             } else {
               buffer = null;
-              resolve({done: true});
+              resolve({done: true, value: undefined});
             }
           });
         });

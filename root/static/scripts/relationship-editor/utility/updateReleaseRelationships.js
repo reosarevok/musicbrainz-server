@@ -37,7 +37,7 @@ function workHasNoRecordings(
   writableRootState: {...ReleaseRelationshipEditorStateT},
   work: WorkT,
 ): boolean {
-  return findWorkRecordings(writableRootState, work).next().done;
+  return findWorkRecordings(writableRootState, work).next().done === true;
 }
 
 export default function updateReleaseRelationships(

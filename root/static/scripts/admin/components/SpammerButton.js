@@ -144,7 +144,7 @@ export default SpammerButton;
 component _StandaloneSpammerButton<T extends InexactUserT>(
   user: T,
 ) {
-  const [state, dispatch] = React.useReducer(
+  const [state, dispatch] = React.useReducer<StateT<T>, ActionT<T>, T>(
     reducer,
     user,
     createInitialState,
